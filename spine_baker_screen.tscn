@@ -1,0 +1,223 @@
+[gd_scene format=3 uid="uid://usd4i1uf0tuh"]
+
+[ext_resource type="Script" uid="uid://s3jai4cmcsju" path="res://spine_baker_screen.gd" id="1_0ymem"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ymem"]
+bg_color = Color(0.19215687, 0.19215687, 0.19215687, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[node name="SpineBakerScreen" type="Node" unique_id=1502979663]
+script = ExtResource("1_0ymem")
+json_text = "{
+	\"skeleton\": {
+		\"hash\": \"L/0JEaZLHBWt5k9LEXkqzyjCagk\",
+		\"spine\": \"2.1.27\",
+		\"width\": 651.09,
+		\"height\": 1162.5,
+		\"images\": \"./images/\"
+	},
+	\"bones\": [
+		{ \"name\": \"root\" },
+		{ \"name\": \"bone\", \"parent\": \"root\", \"scaleX\": 1.7, \"scaleY\": 1.7 }
+	],
+	\"slots\": [
+		{
+			\"name\": \"{C3A6E259-BE39-432A-9DB4-EB8696D1725B}\",
+			\"bone\": \"root\",
+			\"color\": \"6b6b6bff\"
+		},
+		{ \"name\": \"a00006\", \"bone\": \"bone\", \"attachment\": \"a00014\" }
+	],
+	\"skins\": {
+		\"default\": {
+			\"a00006\": {
+				\"a00006\": { \"x\": -11.25, \"y\": 47.87, \"width\": 294, \"height\": 254 },
+				\"a00007\": { \"x\": -10.75, \"y\": 60.37, \"width\": 291, \"height\": 332 },
+				\"a00008\": { \"x\": -10.75, \"y\": 72.87, \"width\": 295, \"height\": 410 },
+				\"a00009\": { \"x\": -10.75, \"y\": 72.87, \"width\": 295, \"height\": 410 },
+				\"a00010\": { \"x\": -2.75, \"y\": 38.37, \"width\": 343, \"height\": 282 },
+				\"a00011\": { \"x\": 0.24, \"y\": 24.87, \"width\": 339, \"height\": 296 },
+				\"a00012\": { \"x\": -13.75, \"y\": 22.37, \"width\": 402, \"height\": 302 },
+				\"a00013\": { \"x\": 12.74, \"y\": 20.37, \"width\": 412, \"height\": 310 },
+				\"a00014\": { \"x\": -0.25, \"y\": 23.87, \"width\": 383, \"height\": 340 },
+				\"a00015\": { \"x\": -0.75, \"y\": 19.37, \"width\": 379, \"height\": 318 },
+				\"a00016\": { \"x\": -10.75, \"y\": 18.87, \"width\": 414, \"height\": 315 },
+				\"a00017\": { \"x\": 12.74, \"y\": 19.37, \"width\": 413, \"height\": 314 },
+				\"a00018\": { \"x\": 4.74, \"y\": 25.87, \"width\": 380, \"height\": 333 },
+				\"a00019\": { \"x\": 5.74, \"y\": 18.87, \"width\": 409, \"height\": 319 },
+				\"a00020\": { \"x\": 0.74, \"y\": 18.87, \"width\": 460, \"height\": 316 },
+				\"a00021\": { \"x\": 3.74, \"y\": 18.87, \"width\": 448, \"height\": 315 },
+				\"a00022\": { \"x\": -12.75, \"y\": 24.87, \"width\": 409, \"height\": 337 }
+			}
+		}
+	},
+	\"events\": { \"hit\": {} },
+	\"animations\": {
+		\"bulletAni\": {
+			\"slots\": {
+				\"a00006\": {
+					\"attachment\": [
+						{ \"time\": 0, \"name\": \"a00006\" },
+						{ \"time\": 0.0333, \"name\": \"a00007\" },
+						{ \"time\": 0.0666, \"name\": \"a00008\" },
+						{ \"time\": 0.1, \"name\": \"a00009\" },
+						{ \"time\": 0.1333, \"name\": \"a00010\" },
+						{ \"time\": 0.1666, \"name\": \"a00011\" },
+						{ \"time\": 0.2, \"name\": \"a00012\" },
+						{ \"time\": 0.2333, \"name\": \"a00013\" },
+						{ \"time\": 0.2666, \"name\": \"a00014\" },
+						{ \"time\": 0.3, \"name\": \"a00015\" },
+						{ \"time\": 0.3333, \"name\": \"a00016\" },
+						{ \"time\": 0.3666, \"name\": \"a00017\" },
+						{ \"time\": 0.4, \"name\": \"a00018\" },
+						{ \"time\": 0.4333, \"name\": \"a00019\" },
+						{ \"time\": 0.4666, \"name\": \"a00020\" },
+						{ \"time\": 0.5, \"name\": \"a00021\" },
+						{ \"time\": 0.5333, \"name\": \"a00022\" }
+					]
+				}
+			},
+			\"events\": [{ \"time\": 0.4666, \"name\": \"hit\", \"string\": \"hit\\n\" }]
+		}
+	}
+}
+"
+atlas_text = "
+wanziqianhong_b.png
+size: 1880,1143
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a00006
+  rotate: false
+  xy: 317, 15
+  size: 292, 252
+  orig: 294, 254
+  offset: 1, 1
+  index: -1
+a00007
+  rotate: false
+  xy: 1584, 472
+  size: 289, 330
+  orig: 291, 332
+  offset: 1, 1
+  index: -1
+a00008
+  rotate: false
+  xy: 632, 321
+  size: 293, 408
+  orig: 295, 410
+  offset: 1, 1
+  index: -1
+a00009
+  rotate: false
+  xy: 632, 321
+  size: 293, 408
+  orig: 295, 410
+  offset: 1, 1
+  index: -1
+a00010
+  rotate: true
+  xy: 1264, 417
+  size: 341, 280
+  orig: 343, 282
+  offset: 1, 1
+  index: -1
+a00011
+  rotate: true
+  xy: 1584, 804
+  size: 337, 294
+  orig: 339, 296
+  offset: 1, 1
+  index: -1
+a00012
+  rotate: true
+  xy: 942, 741
+  size: 400, 300
+  orig: 402, 302
+  offset: 1, 1
+  index: -1
+a00013
+  rotate: true
+  xy: 632, 731
+  size: 410, 308
+  orig: 412, 310
+  offset: 1, 1
+  index: -1
+a00014
+  rotate: true
+  xy: 1244, 760
+  size: 381, 338
+  orig: 383, 340
+  offset: 1, 1
+  index: -1
+a00015
+  rotate: false
+  xy: 1041, 4
+  size: 377, 316
+  orig: 379, 318
+  offset: 1, 1
+  index: -1
+a00016
+  rotate: true
+  xy: 317, 269
+  size: 412, 313
+  orig: 414, 315
+  offset: 1, 1
+  index: -1
+a00017
+  rotate: true
+  xy: 318, 730
+  size: 411, 312
+  orig: 413, 314
+  offset: 1, 1
+  index: -1
+a00018
+  rotate: true
+  xy: 1546, 92
+  size: 378, 331
+  orig: 380, 333
+  offset: 1, 1
+  index: -1
+a00019
+  rotate: false
+  xy: 632, 2
+  size: 407, 317
+  orig: 409, 319
+  offset: 1, 1
+  index: -1
+a00020
+  rotate: true
+  xy: 2, 683
+  size: 458, 314
+  orig: 460, 316
+  offset: 1, 1
+  index: -1
+a00021
+  rotate: true
+  xy: 2, 235
+  size: 446, 313
+  orig: 448, 315
+  offset: 1, 1
+  index: -1
+a00022
+  rotate: true
+  xy: 927, 322
+  size: 407, 335
+  orig: 409, 337
+  offset: 1, 1
+  index: -1
+"
+dir = "res://test"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1632392243]
+zoom = Vector2(0.445, 0.445)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1961993216]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_0ymem")
