@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wg563nn0yap"
-path="res://.godot/imported/wanziqianhong_b.png-bbf2943e13fcaa0f2249983041c23e20.ctex"
+uid="uid://dwwwh5p4cdhvs"
+path="res://.godot/imported/emolanjiao_s.png-306a1546e0ed8a70146dea329f6bb06e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://test/wanziqianhong_b.png"
-dest_files=["res://.godot/imported/wanziqianhong_b.png-bbf2943e13fcaa0f2249983041c23e20.ctex"]
+source_file="res://_output/emolanjiao_s.png"
+dest_files=["res://.godot/imported/emolanjiao_s.png-306a1546e0ed8a70146dea329f6bb06e.ctex"]
 
 [params]
 

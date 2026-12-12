@@ -1,0 +1,14 @@
+[remap]
+
+importer="custom.atlas.source.importer"
+type="AtlasSource"
+uid="uid://37fi76gcm8ee"
+path="res://.godot/imported/wangzhezhiquan_s.atlas-6b9c6af22a68e2619663321f7c531b60.tres"
+
+[deps]
+
+source_file="res://test/wangzhezhiquan_s.atlas"
+dest_files=["res://.godot/imported/wangzhezhiquan_s.atlas-6b9c6af22a68e2619663321f7c531b60.tres"]
+
+[params]
+

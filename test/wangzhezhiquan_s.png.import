@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bu1mxahhgq66l"
-path="res://.godot/imported/out.png-4418834697e3b0aa9baea0a6a6e87f3d.ctex"
+uid="uid://bosmus6a4rraa"
+path="res://.godot/imported/wangzhezhiquan_s.png-53cc95a9fe8573d64ce67906c1d7fcfd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://out.png"
-dest_files=["res://.godot/imported/out.png-4418834697e3b0aa9baea0a6a6e87f3d.ctex"]
+source_file="res://test/wangzhezhiquan_s.png"
+dest_files=["res://.godot/imported/wangzhezhiquan_s.png-53cc95a9fe8573d64ce67906c1d7fcfd.ctex"]
 
 [params]
 

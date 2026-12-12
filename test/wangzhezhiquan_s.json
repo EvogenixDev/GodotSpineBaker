@@ -1,0 +1,152 @@
+{
+	"skeleton": {
+		"hash": "ot1N/w7R0aaFS8v/ZHYgXWNj0gE",
+		"spine": "2.1.27",
+		"width": 250.0,
+		"height": 250.0,
+		"images": ""
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "bone2",
+			"parent": "root",
+			"x": -354.79,
+			"y": 4.55
+		}
+	],
+	"slots": [
+		{
+			"name": "wang_04",
+			"bone": "bone2",
+			"attachment": "wang_09"
+		}
+	],
+	"skins": {
+		"default": {
+			"wang_04": {
+				"wang_04": {
+					"width": 250.0,
+					"height": 250.0
+				},
+				"wang_05": {
+					"width": 250.0,
+					"height": 250.0
+				},
+				"wang_06": {
+					"width": 250.0,
+					"height": 250.0
+				},
+				"wang_07": {
+					"width": 250.0,
+					"height": 250.0
+				},
+				"wang_08": {
+					"width": 250.0,
+					"height": 250.0
+				},
+				"wang_09": {
+					"width": 250.0,
+					"height": 250.0
+				}
+			}
+		}
+	},
+	"events": {
+		"fire": {}
+	},
+	"animations": {
+		"spellAni": {
+			"slots": {
+				"wang_04": {
+					"attachment": [
+						{
+							"time": 0.0,
+							"name": "wang_04"
+						},
+						{
+							"time": 0.0333,
+							"name": "wang_05"
+						},
+						{
+							"time": 0.0666,
+							"name": "wang_06"
+						},
+						{
+							"time": 0.1,
+							"name": "wang_07"
+						},
+						{
+							"time": 0.1333,
+							"name": "wang_08"
+						},
+						{
+							"time": 0.1666,
+							"name": "wang_09"
+						},
+						{
+							"time": 0.2,
+							"name": "wang_04"
+						},
+						{
+							"time": 0.2333,
+							"name": "wang_05"
+						},
+						{
+							"time": 0.2666,
+							"name": "wang_06"
+						},
+						{
+							"time": 0.3,
+							"name": "wang_07"
+						},
+						{
+							"time": 0.3333,
+							"name": "wang_08"
+						},
+						{
+							"time": 0.3666,
+							"name": "wang_09"
+						},
+						{
+							"time": 0.4,
+							"name": null
+						}
+					]
+				}
+			},
+			"bones": {
+				"bone2": {
+					"rotate": [
+						{
+							"time": 0.0,
+							"angle": 0.0
+						}
+					],
+					"translate": [
+						{
+							"time": 0.0,
+							"x": 354.79,
+							"y": 55.44
+						}
+					],
+					"scale": [
+						{
+							"time": 0.0,
+							"x": 0.9,
+							"y": 0.9
+						}
+					]
+				}
+			},
+			"events": [
+				{
+					"time": 0.3666,
+					"name": "fire"
+				}
+			]
+		}
+	}
+}

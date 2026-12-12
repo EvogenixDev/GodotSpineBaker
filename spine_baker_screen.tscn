@@ -4,3 +4,5 @@
 
 [node name="SpineBakerScreen" type="Node" unique_id=1502979663]
 script = ExtResource("1_0ymem")
+json_path = "res://test/tianmiguangxian_s.json"
+animation_name = "spellAni"
