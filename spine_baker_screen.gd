@@ -12,9 +12,14 @@ class BakeResult:
 		r.error = err
 		return r
 
+## Путь к основному файлу из спайна
 @export_file("*.json") var json_path: String
+## Опционально - расширение файла с атласом.
+## используется .txt, чтобы видеть файл в движке
 @export var atlas_extension: String = ".atlas.txt"
+## Имя анимации, которую нужно запечь
 @export var animation_name: String
+## Количество строк в выходном спрайт листе
 @export var rows_count: int = 2
 @export_tool_button("Bake") var bake := _bake
 
@@ -33,9 +38,11 @@ func _bake() -> void:
 
 	result.sheet.save_png("res://_output/%s" % json_path.get_file().replace(".json", ".png"))
 	EditorInterface.get_resource_filesystem().scan()
-	
 
+
+## Запечка анимации в спрайт лист
 func _bake_animation(animation: SPAnimation, data: SPData) -> BakeResult:
+	#TODO: работает некорректно. Парсер анимации нужно будет исправить
 	if animation.timelines.size() > 1:
 		return BakeResult.with_error("Нельзя больше одной дорожки анимации")
 
@@ -50,7 +57,8 @@ func _bake_animation(animation: SPAnimation, data: SPData) -> BakeResult:
 	var bbox := Rect2()
 	var first := true
 	var drawings: Array[Dictionary] = []
-	
+
+	# Вычисление финальных размеров и позиции кадров
 	for key in timeline.keys:
 		var region_name: String = key["name"]
 		var attachment: Dictionary = skin[region_name]
@@ -78,6 +86,7 @@ func _bake_animation(animation: SPAnimation, data: SPData) -> BakeResult:
 	var sheet := Image.create_empty(columns * frame_size.x, rows * frame_size.y, false, Image.FORMAT_RGBA8)
 	sheet.fill(Color.TRANSPARENT)
 
+	# Финальный рендеринг каждого кадра на спрайт листе
 	for i in drawings.size():
 		var drawing = drawings[i]
 		sprite.position = drawing.offset - bbox.position
@@ -97,7 +106,8 @@ func _bake_animation(animation: SPAnimation, data: SPData) -> BakeResult:
 	result.rows = rows
 	return result
 
-	
+
+## Создание структуры спрайтов для анимации
 func _create_view(data: SPData) -> Node2D:
 	var temp: Dictionary[SPBone, Node2D] = {}
 	
